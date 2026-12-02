@@ -1,6 +1,6 @@
 # GitHub 진행 정리
 
-> **회의록이 아닙니다.** 레포의 커밋·Issue·PR 기록을 주차별로 모은 진행 정리입니다. 실제 회의 기록은 [[Home]]의 회의록 목록을 봅니다.
+> **회의록이 아닙니다.** 레포의 커밋·Issue·PR 기록을 주차별로 모은 진행 정리입니다. 실제 회의 기록은 [Home](https://github.com/DJU-Chronos/MAGAMI/wiki)의 회의록 목록을 봅니다.
 > 기준: 2026-12-02 저녁, 날짜는 한국 시간. 주간 요약은 [docs/weekly-log.md](https://github.com/DJU-Chronos/MAGAMI/blob/main/docs/weekly-log.md), 계획 변경 근거는 [docs/decisions.md](https://github.com/DJU-Chronos/MAGAMI/blob/main/docs/decisions.md).
 
 ## 한눈에 보기
@@ -8,7 +8,7 @@
 | 주차 | 기간 | GitHub에서 일어난 일 |
 |---|---|---|
 | 1~2주차 | 10.12 ~ 10.25 | 10.22 Organization·레포 생성, main 보호 규칙, Issue #1, 기본 구조 브랜치(커밋 2) |
-| 3~5주차 | 10.26 ~ 11.15 | 레포 기록 없음 (개발 착수 지연). 11.05 팀 회의 → [[회의록 2026-11-05|회의록-2026-11-05]] |
+| 3~5주차 | 10.26 ~ 11.15 | 레포 기록 없음 (개발 착수 지연). 11.05 팀 회의 → [회의록 2026-11-05](https://github.com/DJU-Chronos/MAGAMI/wiki/회의록-2026-11-05) |
 | 6주차 | 11.16 ~ 11.22 | 11.17 계획 변경 결정, 계획 변경 기록 커밋 6개(#2) 로컬 작성 → 11.27 push |
 | 7주차 | 11.23 ~ 11.30 | Issue 28개(세훈 15·혜령 9·재원 4), PR 27개(세훈 16·혜령 11), 머지 20개 |
 | 8주차 | 12.01 ~ 12.02 | Issue 4개(세훈 2·재원 2), PR 13개(세훈 8·재원 4·혜령 1), 머지 15개 |
